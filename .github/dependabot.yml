@@ -1,6 +1,47 @@
 version: 2
 updates:
-  - package-ecosystem: nuget
+  - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: monthly
+      interval: "monthly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      npm:
+        patterns:
+          - "*"
+
+  - package-ecosystem: "nuget"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      # Microsoft.* and System.* packages are released together as part of
+      # the .NET servicing train (e.g. 10.0.x or 11.0.x), so group them.
+      dotnet:
+        patterns:
+          - "Microsoft.*"
+          - "System.*"
+      Roslynator:
+        patterns:
+          - "Roslynator.*"
+    commit-message:
+      prefix: fix
+      prefix-development: chore
+      include: scope
+
+  - package-ecosystem: "dotnet-sdk"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: fix
+      prefix-development: chore
+      include: scope

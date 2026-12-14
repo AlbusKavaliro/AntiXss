@@ -1,0 +1,22 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "packageRules": [
+    {
+      "groupName": "dotnet",
+      "matchPackageNames": ["Microsoft.*", "System.*"]
+    },
+    {
+      "groupName": "Roslynator",
+      "matchPackageNames": ["Roslynator.*"]
+    },
+    {
+      "groupName": "github-actions",
+      "matchManagers": ["github-actions"]
+    },
+    {
+      "groupName": "npm",
+      "matchManagers": ["npm"]
+    }
+  ]
+}
