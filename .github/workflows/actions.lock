@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/codeql.yml':
         - 'actions/checkout@v7.0.1'
-        - 'github/codeql-action@v4.39.6'
+        - 'github/codeql-action@v4.39.7'
     '.github/workflows/component-detection.yml':
         - 'actions/checkout@v7.0.1'
         - 'advanced-security/component-detection-dependency-submission-action@v0.2.1'
@@ -15,7 +15,7 @@ workflows:
     '.github/workflows/dotnet.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-dotnet@v6.1.0'
-        - 'codecov/codecov-action@v7.1.1'
+        - 'codecov/codecov-action@v7.2.0'
         - 'codecov/test-results-action@v1.2.1'
     '.github/workflows/linter.yml':
         - 'actions/checkout@v7.0.1'
@@ -25,7 +25,7 @@ workflows:
         - 'actions/setup-dotnet@v6.1.0'
         - 'actions/setup-node@v7.2.0'
     '.github/workflows/semantic-pull-request.yml':
-        - 'amannn/action-semantic-pull-request@v6.1.4'
+        - 'amannn/action-semantic-pull-request@v6.1.5'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -57,14 +57,14 @@ dependencies:
         commit: 'sha1-9887d3a4295305f4e7b03a1cfdb2099d44cadf52'
         owner_id: 71494179
         repo_id: 604441937
-    'amannn/action-semantic-pull-request@v6.1.4':
-        ref: 'v6.1.4'
-        commit: 'sha1-66e72920af32222769c386d81f89656ebcb6d6d5'
+    'amannn/action-semantic-pull-request@v6.1.5':
+        ref: 'v6.1.5'
+        commit: 'sha1-b0fd9c20aede61f407aa35cbbc880859a51ceac5'
         owner_id: 4038316
         repo_id: 220418983
-    'codecov/codecov-action@v7.1.1':
-        ref: 'v7.1.1'
-        commit: 'sha1-303a32d7a59b442fa8d48b6a1cc6825c09c847a5'
+    'codecov/codecov-action@v7.2.0':
+        ref: 'v7.2.0'
+        commit: 'sha1-84b928902c8a96b3233d9019a0c1384c2a593d32'
         owner_id: 8226205
         repo_id: 200299178
         uses:
@@ -74,9 +74,9 @@ dependencies:
         commit: 'sha1-0fa95f0e1eeaafde2c782583b36b28ad0d8c77d3'
         owner_id: 8226205
         repo_id: 761956558
-    'github/codeql-action@v4.39.6':
-        ref: 'v4.39.6'
-        commit: 'sha1-819595899d1cfe1cc8699600736abce75d59edb3'
+    'github/codeql-action@v4.39.7':
+        ref: 'v4.39.7'
+        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
         owner_id: 9919
         repo_id: 259445878
     'super-linter/super-linter@v9.0.0':
